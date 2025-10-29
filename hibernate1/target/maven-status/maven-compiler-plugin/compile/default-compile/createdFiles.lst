@@ -1,0 +1,6 @@
+util/HibernateUtil.class
+dao/IDao.class
+services/MachineService.class
+services/SalleService.class
+entities/Machine.class
+entities/Salle.class

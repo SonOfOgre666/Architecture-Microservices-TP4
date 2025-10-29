@@ -1,0 +1,6 @@
+/home/SonOfOgre/Desktop/TP4/hibernate1/src/main/java/dao/IDao.java
+/home/SonOfOgre/Desktop/TP4/hibernate1/src/main/java/entities/Machine.java
+/home/SonOfOgre/Desktop/TP4/hibernate1/src/main/java/entities/Salle.java
+/home/SonOfOgre/Desktop/TP4/hibernate1/src/main/java/services/MachineService.java
+/home/SonOfOgre/Desktop/TP4/hibernate1/src/main/java/services/SalleService.java
+/home/SonOfOgre/Desktop/TP4/hibernate1/src/main/java/util/HibernateUtil.java
